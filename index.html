@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing Hub Case Study</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="blocker">
+      <h2>Enter Password to Access Case Study</h2>
+      <input type="password" id="password" placeholder="Enter Password" />
+      <button onclick="checkPassword()">Submit</button>
+      <p id="errorMessage" style="color: red" class="hidden">
+        Incorrect password. Try again.
+      </p>
+    </div>
+
+    <main id="caseStudy">
+      <div class="hero-section">
+        <iframe
+          style="border: 0px solid rgba(0, 0, 0, 0.1)"
+          width="100%"
+          height="100%"
+          src="https://embed.figma.com/slides/WVbk7N3SGQLQM01oXRcSTQ/Pricing-Hub-Case-Study?node-id=2077-341&embed-host=share"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>

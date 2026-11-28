@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+}
+
+main {
+  margin: auto;
+}
+
+#blocker {
+  display: block;
+  width: 300px;
+  height: auto;
+  margin: auto;
+  text-align: center;
+}
+
+#caseStudy {
+  display: none;
+}
+
+.hidden {
+  display: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  color: #2e2e2e;
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+p,
+li {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+}
+
+ul {
+  padding: 0 0 0 24px;
+}
+
+.hero-section {
+  background-color: #bddaf3;
+  margin: auto;
+  height: 100vh;
+  width: 90%;
+}
+
+@media (max-width: 768px) {
+}
